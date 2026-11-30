@@ -24,6 +24,11 @@
       {"@context":"https://schema.org","@type":"TechArticle","headline":"How to solve VAT with Airbnb and Booking","inLanguage":"en","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.superhostem.cz/knowledge-base/html/en/jak-resit-dph-u-airbnb-a-booking.html"}}
     </script>
     <script>
+      if (window.location.hostname === "knowledgebase" + ".superhostem.cz") {
+        window.location.replace("https://www.superhostem.cz" + window.location.pathname + window.location.search + window.location.hash);
+      }
+    </script>
+    <script>
       (() => {
         let preference = "light";
         try {

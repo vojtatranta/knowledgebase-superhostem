@@ -22,6 +22,11 @@
     <title>First login: from your property to your first stay | Superhostem</title>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"First login: from your property to your first stay","inLanguage":"en","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.superhostem.cz/knowledge-base/html/en/prvni-prihlaseni-a-orientace-v-uctu.html"}}</script>
     <script>
+      if (window.location.hostname === "knowledgebase" + ".superhostem.cz") {
+        window.location.replace("https://www.superhostem.cz" + window.location.pathname + window.location.search + window.location.hash);
+      }
+    </script>
+    <script>
       (() => {
         let preference = "light";
         try {

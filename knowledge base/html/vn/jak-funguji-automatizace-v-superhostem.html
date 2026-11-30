@@ -22,6 +22,11 @@
     <title>Tự động hóa liên lạc với khách | Superhostem</title>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Tự động hóa liên lạc với khách","inLanguage":"vi","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.superhostem.cz/knowledge-base/html/vn/jak-funguji-automatizace-v-superhostem.html"}}</script>
     <script>
+      if (window.location.hostname === "knowledgebase" + ".superhostem.cz") {
+        window.location.replace("https://www.superhostem.cz" + window.location.pathname + window.location.search + window.location.hash);
+      }
+    </script>
+    <script>
       (() => {
         let preference = "light";
         try {

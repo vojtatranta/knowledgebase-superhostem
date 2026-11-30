@@ -21,6 +21,11 @@
     <meta name="twitter:description" content="Help Center | Superhostem.cz – guide for short-term rental hosts on Superhostem.cz." />
     <title>Help Center | Superhostem.cz</title>
     <script>
+      if (window.location.hostname === "knowledgebase" + ".superhostem.cz") {
+        window.location.replace("https://www.superhostem.cz" + window.location.pathname + window.location.search + window.location.hash);
+      }
+    </script>
+    <script>
       (() => {
         let preference = "light";
         try {
@@ -218,6 +223,7 @@
               <h3>Legislation and duties</h3>
               <p>Czech host duties and monthly agenda.</p>
               <a href="./zakladni-legislativni-povinnosti-hostitele-v-cr.html">Host duties</a>
+              <a href="./proc-vest-evidenci-hostu-a-pobytu.html">Guest register: why keep guest and stay records</a>
               <a href="./jak-funguje-poplatek-z-pobytu.html">Register for the local stay fee</a>
               <a href="./jak-mesicne-zpracovat-poplatky-obci-v-superhostem.html">Check and remit municipality fees</a>
               <a href="./jak-se-zaregistrovat-do-ubyportu.html">Ubyport registration</a>

@@ -21,6 +21,11 @@
     <meta name="twitter:description" content="Trung tâm trợ giúp | Superhostem.cz – hướng dẫn cho chủ nhà cho thuê ngắn hạn trên Superhostem.cz." />
     <title>Trung tâm trợ giúp | Superhostem.cz</title>
     <script>
+      if (window.location.hostname === "knowledgebase" + ".superhostem.cz") {
+        window.location.replace("https://www.superhostem.cz" + window.location.pathname + window.location.search + window.location.hash);
+      }
+    </script>
+    <script>
       (() => {
         let preference = "light";
         try {
@@ -218,6 +223,7 @@
               <h3>Pháp lý và nghĩa vụ</h3>
               <p>Các nghĩa vụ của host tại Séc và công việc hằng tháng.</p>
               <a href="./zakladni-legislativni-povinnosti-hostitele-v-cr.html">Nghĩa vụ của host</a>
+              <a href="./proc-vest-evidenci-hostu-a-pobytu.html">Sổ đăng ký khách lưu trú: vì sao cần lưu hồ sơ</a>
               <a href="./jak-funguje-poplatek-z-pobytu.html">Đăng ký phí lưu trú địa phương</a>
               <a href="./jak-mesicne-zpracovat-poplatky-obci-v-superhostem.html">Kiểm tra và nộp phí cho địa phương</a>
               <a href="./jak-se-zaregistrovat-do-ubyportu.html">Đăng ký Ubyport</a>

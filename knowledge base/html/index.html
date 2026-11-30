@@ -21,6 +21,11 @@
     <meta name="twitter:description" content="Centrum nápovědy | Superhostem.cz – návod pro hostitele krátkodobých pronájmů na Superhostem.cz." />
     <title>Centrum nápovědy | Superhostem.cz</title>
     <script>
+      if (window.location.hostname === "knowledgebase" + ".superhostem.cz") {
+        window.location.replace("https://www.superhostem.cz" + window.location.pathname + window.location.search + window.location.hash);
+      }
+    </script>
+    <script>
       (() => {
         let preference = "light";
         try {
@@ -218,6 +223,7 @@
               <h3>Legislativa a povinnosti</h3>
               <p>České povinnosti hostitele a měsíční agenda.</p>
               <a href="./zakladni-legislativni-povinnosti-hostitele-v-cr.html">Povinnosti hostitele</a>
+              <a href="./proc-vest-evidenci-hostu-a-pobytu.html">Domovní kniha: kdo ji vede, co obsahuje a jak ji uchovat</a>
               <a href="./jak-funguje-poplatek-z-pobytu.html">Jak se zaregistrovat k místnímu poplatku</a>
               <a href="./jak-mesicne-zpracovat-poplatky-obci-v-superhostem.html">Jak zkontrolovat a odvést poplatky obci</a>
               <a href="./jak-se-zaregistrovat-do-ubyportu.html">Registrace do Ubyport</a>

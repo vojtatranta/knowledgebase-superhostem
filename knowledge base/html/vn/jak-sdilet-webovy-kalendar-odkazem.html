@@ -22,6 +22,11 @@
     <title>Chia sẻ lịch web bằng liên kết | Superhostem</title>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Chia sẻ lịch web bằng liên kết","inLanguage":"vi","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.superhostem.cz/knowledge-base/html/vn/jak-sdilet-webovy-kalendar-odkazem.html"}}</script>
     <script>
+      if (window.location.hostname === "knowledgebase" + ".superhostem.cz") {
+        window.location.replace("https://www.superhostem.cz" + window.location.pathname + window.location.search + window.location.hash);
+      }
+    </script>
+    <script>
       (() => {
         let preference = "light";
         try {

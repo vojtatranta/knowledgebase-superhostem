@@ -55,6 +55,37 @@ for (const [slug, versions] of Object.entries(notes)) {
       html = html.replace('Copy the full link ending in <b>.ics</b>.', 'Copy the complete export URL, including any query parameters.');
       html = html.replace('Sao chép toàn bộ liên kết kết thúc bằng <b>.ics</b>.', 'Sao chép toàn bộ URL xuất, gồm cả tham số sau dấu hỏi nếu có.');
     }
+    if (slug === 'proc-vest-evidenci-hostu-a-pobytu') {
+      const labels = [
+        ['Vydává Superhostem', 'Zdroje ověřeny', 'Oficiální zdroje', 'Policie ČR: povinnosti ubytovatele, hlášení a uchování evidence', 'Zákon č. 326/1999 Sb., § 101: obsah a uchování domovní knihy'],
+        ['Published by Superhostem', 'Sources checked', 'Official sources', 'Czech Police: accommodation-provider duties, reporting and retention (Czech)', 'Act No. 326/1999, Section 101: guest-register contents and retention (Czech)'],
+        ['Đơn vị xuất bản: Superhostem', 'Kiểm tra nguồn ngày', 'Nguồn chính thức', 'Cảnh sát Séc: nghĩa vụ cơ sở lưu trú, báo cáo và lưu hồ sơ (tiếng Séc)', 'Luật số 326/1999, Điều 101: nội dung và lưu sổ khách (tiếng Séc)']
+      ][i];
+      const sources = [
+        'https://policie.gov.cz/reditelstvi-sluzby-cizinecke-policie/povinnosti-ubytovatele',
+        'https://mze.gov.cz/public/portal/mze/legislativa/vap48225-153239'
+      ];
+      // This is a source-check date, not a claim of review by a named lawyer.
+      const metadata = `<p class="kb-article-review">${labels[0]} · ${labels[1]}: <time datetime="2026-11-06">2026-11-06</time></p>`;
+      html = html.replace(/\s*<p class="kb-article-review">[\s\S]*?<\/p>/g, '');
+      html = html.replace(/(<p class="kb-article-lead">[\s\S]*?<\/p>)/, `$1\n${metadata}`);
+      const citations = `<section id="official-sources"><h2>${labels[2]}</h2><ul>${sources.map((url, n) => `<li><a href="${url}" target="_blank" rel="noreferrer">${labels[n + 3]}</a></li>`).join('')}</ul></section>`;
+      html = html.replace(/\s*<section id="official-sources">[\s\S]*?<\/section>/g, '');
+      html = html.replace(note, note + '\n' + citations);
+      html = html.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/, (_, open, json, close) => {
+        const schema = JSON.parse(json);
+        schema.publisher = { '@type': 'Organization', name: 'Superhostem', url: 'https://www.superhostem.cz/' };
+        schema.dateModified = '2026-11-06';
+        schema.citation = sources;
+        return open + JSON.stringify(schema) + close;
+      });
+      const indexFile = path.join(base, locale, 'index.html');
+      let index = fs.readFileSync(indexFile, 'utf8');
+      const title = html.match(/<h1[^>]*>([^<]+)<\/h1>/)[1];
+      const anchor = /(<a href="\.\/zakladni-legislativni-povinnosti-hostitele-v-cr\.html">[^<]*<\/a>)(?!\s*<a href="\.\/proc-vest-evidenci-hostu-a-pobytu\.html">)/;
+      index = index.replace(anchor, `$1\n              <a href="./${slug}.html">${title}</a>`);
+      fs.writeFileSync(indexFile, index);
+    }
     fs.writeFileSync(file, html);
   });
 }
