@@ -5,7 +5,7 @@ import { updateArticleCta } from './lib/article-cta.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const htmlRoot = path.join(root, 'knowledge base/html');
-const articles = ['workflow-guides.json', 'reviewed-guides.json']
+const articles = ['workflow-guides.json', 'reviewed-guides.json', 'dashboard-guides.json']
   .filter(file => fs.existsSync(path.join(root, 'knowledge base', file)))
   .flatMap(file => JSON.parse(fs.readFileSync(path.join(root, 'knowledge base', file), 'utf8')));
 const base = 'https://www.superhostem.cz/knowledge-base/html/';

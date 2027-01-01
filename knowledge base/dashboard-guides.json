@@ -1,0 +1,641 @@
+[
+  {
+    "slug": "jak-upravit-ceny-a-dostupnost",
+    "indexAfter": "jak-pridat-novou-nemovitost",
+    "relatedSlugs": [
+      "jak-funguje-prehled-rezervaci",
+      "prvni-prihlaseni-a-orientace-v-uctu"
+    ],
+    "en": {
+      "title": "How to change rates and availability",
+      "lead": "Open Pricing for a connected rental.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Select nights",
+          "html": "<p>Use Calendar for one property or Timeline for several. Check the property and currency before selecting nights.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Edit the rate",
+          "html": "<p>Select the first and last nights, narrow the weekdays if needed and enter the nightly rate or minimum stay. Choose Open or Closed only to change sales. Existing bookings and blocks stay protected.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Review before saving",
+          "html": "<p>Apply your changes and review the affected nights and properties. Save, then check the calendar. For advance notice, arrival days or maximum stay, open Booking rules.</p>"
+        }
+      ]
+    },
+    "cs": {
+      "title": "Jak upravit ceny a dostupnost",
+      "lead": "U propojené nemovitosti otevřete Ceny.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Vyberte noci",
+          "html": "<p>Pro jednu nemovitost použijte kalendář, pro více časovou osu. Zkontrolujte nemovitost a měnu.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Upravte cenu",
+          "html": "<p>Vyberte první a poslední noc, případně omezte dny v týdnu a zadejte cenu či minimální délku pobytu. Prodej otevřete nebo zavřete jen při změně dostupnosti. Rezervace a blokace zůstanou chráněné.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Zkontrolujte návrh",
+          "html": "<p>Použijte změny v návrhu. Před uložením zkontrolujte noci i nemovitosti a potom ověřte kalendář. Předstih, dny příjezdu a maximální pobyt upravíte v pravidlech rezervací.</p>"
+        }
+      ]
+    },
+    "vi": {
+      "title": "Cách thay đổi giá và tình trạng phòng",
+      "lead": "Mở mục Giá của chỗ nghỉ đã kết nối.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Chọn đêm",
+          "html": "<p>Dùng lịch cho một chỗ nghỉ hoặc dòng thời gian cho nhiều nơi. Kiểm tra chỗ nghỉ và loại tiền.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Chỉnh giá",
+          "html": "<p>Chọn đêm đầu và đêm cuối, lọc ngày trong tuần nếu cần rồi nhập giá hoặc số đêm tối thiểu. Chỉ mở hoặc đóng bán khi muốn đổi tình trạng phòng. Đêm đã đặt hoặc bị chặn vẫn được giữ nguyên.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Kiểm tra trước khi lưu",
+          "html": "<p>Áp dụng vào bản nháp. Kiểm tra các đêm và chỗ nghỉ trước khi lưu rồi xem lại lịch. Mở quy tắc đặt phòng để chỉnh thời gian đặt trước, ngày nhận phòng hoặc số đêm tối đa.</p>"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "jak-propojit-rezervacni-portaly",
+    "indexAfter": "jak-pridat-novou-nemovitost",
+    "relatedSlugs": [
+      "jak-funguje-napojeni-pres-ical",
+      "prvni-prihlaseni-a-orientace-v-uctu"
+    ],
+    "en": {
+      "title": "How to connect a booking platform",
+      "lead": "Open the property’s reservation sources and select the platform.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Choose a source",
+          "html": "<p>For booked dates alone, paste its iCal export link. Email forwarding can add guest details and flag changes, but updates may arrive late.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Match listings",
+          "html": "<p>For live availability, choose Channel Manager if your workspace has access. Back up existing rates and availability first. Match each listing to the correct property and review rates and restrictions before approval.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Check both calendars",
+          "html": "<p>Check the connection status and compare a booked night and a free night on both calendars. If they differ, check the listing match and import history before adding another feed.</p>"
+        }
+      ]
+    },
+    "cs": {
+      "title": "Jak propojit rezervační portál",
+      "lead": "Ve zdrojích rezervací vyberte portál.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Vyberte zdroj",
+          "html": "<p>Pro obsazené dny stačí odkaz na export iCal. Přeposílání e-mailů doplní údaje o hostech a upozorní na změny, ale zprávy mohou mít zpoždění.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Přiřaďte nabídky",
+          "html": "<p>Pro živou dostupnost zvolte Channel Manager, pokud k němu máte přístup. Nejprve zálohujte ceny a dostupnost. Přiřaďte nabídky ke správným nemovitostem a před schválením ověřte ceny a omezení.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Ověřte oba kalendáře",
+          "html": "<p>Ověřte stav propojení a porovnejte obsazenou i volnou noc v obou kalendářích. Při rozdílu ověřte přiřazení a historii importu, než přidáte další zdroj.</p>"
+        }
+      ]
+    },
+    "vi": {
+      "title": "Cách kết nối nền tảng đặt phòng",
+      "lead": "Chọn nền tảng trong nguồn đặt phòng của chỗ nghỉ.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Chọn nguồn",
+          "html": "<p>Dán liên kết xuất iCal để nhập ngày đã đặt. Chuyển tiếp email có thể bổ sung thông tin khách và báo thay đổi nhưng thư có thể đến muộn.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Ghép tin đăng",
+          "html": "<p>Nếu có quyền truy cập, chọn Channel Manager để đồng bộ tình trạng phòng theo thời gian thực. Sao lưu giá và tình trạng phòng. Ghép từng tin đăng với đúng chỗ nghỉ và kiểm tra giá cùng các hạn chế trước khi duyệt.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Kiểm tra hai lịch",
+          "html": "<p>Kiểm tra kết nối và so sánh một đêm đã đặt và một đêm trống trên hai lịch. Nếu khác nhau, kiểm tra ghép nối và lịch sử nhập trước khi thêm nguồn khác.</p>"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "jak-odpovidat-hostum",
+    "indexAfter": "jak-nastavit-automaticke-emaily",
+    "relatedSlugs": [
+      "jak-nastavit-automaticke-emaily",
+      "prvni-prihlaseni-a-orientace-v-uctu"
+    ],
+    "en": {
+      "title": "How to reply to guests",
+      "lead": "Open Guest messages and select the property and channel.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Choose the channel",
+          "html": "<p>Booking.com and Airbnb conversations need a connected listing with messaging enabled. WhatsApp Business has its own connection.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Review the reply",
+          "html": "<p>Find the conversation and check the guest and stay dates. Review any saved reply or suggestion before sending it through the selected channel.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Check delivery",
+          "html": "<p>Check the thread for the outgoing message before retrying. Gmail sends property emails separately. Use Automations for scheduled emails and Channels to check connections.</p>"
+        }
+      ]
+    },
+    "cs": {
+      "title": "Jak odpovídat hostům",
+      "lead": "Ve zprávách od hostů vyberte nemovitost a kanál.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Vyberte kanál",
+          "html": "<p>Pro Booking.com a Airbnb potřebujete propojenou nabídku s povolenými zprávami. WhatsApp Business má vlastní připojení.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Zkontrolujte odpověď",
+          "html": "<p>Otevřete konverzaci a zkontrolujte hosta a termín pobytu. Před odesláním vybraným kanálem ověřte uloženou odpověď nebo návrh.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Ověřte odeslání",
+          "html": "<p>Než zprávu odešlete znovu, zkontrolujte konverzaci. Gmail odesílá e-maily nemovitosti samostatně. Plánované e-maily najdete v automatizacích, připojení v kanálech.</p>"
+        }
+      ]
+    },
+    "vi": {
+      "title": "Cách trả lời khách",
+      "lead": "Mở tin nhắn khách và chọn chỗ nghỉ cùng kênh.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Chọn kênh",
+          "html": "<p>Booking.com và Airbnb cần tin đăng đã kết nối và bật nhắn tin. WhatsApp Business có kết nối riêng.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Xem lại câu trả lời",
+          "html": "<p>Mở cuộc trò chuyện, kiểm tra tên khách và ngày lưu trú. Đọc lại mẫu trả lời hoặc gợi ý trước khi gửi qua kênh đã chọn.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Kiểm tra tin đã gửi",
+          "html": "<p>Kiểm tra tin đã gửi trong cuộc trò chuyện trước khi thử lại. Gmail gửi email riêng cho chỗ nghỉ. Dùng mục Tự động hóa để hẹn giờ gửi email và mục Kênh để kiểm tra kết nối.</p>"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "jak-zkontrolovat-import-rezervaci",
+    "indexAfter": "co-delat-kdyz-chybi-rezervace",
+    "relatedSlugs": [
+      "co-delat-kdyz-chybi-rezervace",
+      "prvni-prihlaseni-a-orientace-v-uctu"
+    ],
+    "en": {
+      "title": "How to investigate a missing booking",
+      "lead": "Open Import reports for the property and find the latest run for the source.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Find the import",
+          "html": "<p>If no run appears, check the connection and sync the calendar.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Compare dates",
+          "html": "<p>Open the run and compare the imported dates with the original booking. A blocked date can appear as an event without a guest name.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Avoid duplicates",
+          "html": "<p>Check Reservations for the same dates before converting an event or adding a booking. If the run failed, correct the source and verify the next result.</p>"
+        }
+      ]
+    },
+    "cs": {
+      "title": "Jak dohledat chybějící rezervaci",
+      "lead": "V reportech importu najděte poslední import daného zdroje a nemovitosti.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Najděte import",
+          "html": "<p>Pokud chybí, ověřte propojení a synchronizujte kalendář.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Porovnejte termíny",
+          "html": "<p>Otevřete detail a porovnejte data s původní rezervací. Blokace se může zobrazit jako událost bez jména hosta.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Předejděte duplicitám",
+          "html": "<p>Před převodem události či ručním přidáním zkontrolujte stejný termín v rezervacích. Při chybě opravte zdroj a ověřte další import.</p>"
+        }
+      ]
+    },
+    "vi": {
+      "title": "Cách tìm đặt phòng bị thiếu",
+      "lead": "Trong báo cáo nhập, tìm lần nhập gần nhất của nguồn và chỗ nghỉ.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Tìm lần nhập",
+          "html": "<p>Nếu chưa có, kiểm tra kết nối và đồng bộ lịch.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. So sánh ngày",
+          "html": "<p>Mở chi tiết và so sánh ngày với đặt phòng gốc. Ngày bị chặn có thể hiện thành sự kiện không có tên khách.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Tránh trùng lặp",
+          "html": "<p>Kiểm tra cùng ngày trong danh sách đặt phòng trước khi chuyển sự kiện hoặc thêm mới. Nếu có lỗi, sửa nguồn và kiểm tra lần nhập tiếp theo.</p>"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "jak-nastavit-platby-hostu",
+    "indexAfter": "jak-zverejnit-web-ubytovani",
+    "relatedSlugs": [
+      "jak-zverejnit-web-ubytovani",
+      "prvni-prihlaseni-a-orientace-v-uctu"
+    ],
+    "en": {
+      "title": "How to set up guest payments",
+      "lead": "Open Payments for the right workspace.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Check the recipient",
+          "html": "<p>Check the fees and start Stripe setup with the details of the business that will receive guest payments.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Verify the connection",
+          "html": "<p>Finish verification in Stripe and return to check the connection status. If setup is incomplete, finish the outstanding steps before enabling online payments.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Review payment status",
+          "html": "<p>Open the property’s payment settings, review the payment method and save. Check the payment status on the reservation before requesting money again.</p>"
+        }
+      ]
+    },
+    "cs": {
+      "title": "Jak nastavit platby od hostů",
+      "lead": "Otevřete Platby ve správné organizaci.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Ověřte příjemce",
+          "html": "<p>Ověřte poplatky a zahajte nastavení Stripe s údaji příjemce plateb.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Zkontrolujte připojení",
+          "html": "<p>Dokončete ověření ve Stripe a po návratu zkontrolujte stav propojení. Před zapnutím online plateb dokončete zbývající kroky.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Ověřte stav úhrady",
+          "html": "<p>V nastavení plateb nemovitosti zkontrolujte způsob platby a uložte ho. Před další výzvou k úhradě ověřte stav platby v rezervaci.</p>"
+        }
+      ]
+    },
+    "vi": {
+      "title": "Cách thiết lập thanh toán của khách",
+      "lead": "Mở Thanh toán trong đúng tổ chức.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Kiểm tra bên nhận",
+          "html": "<p>Kiểm tra phí và thiết lập Stripe bằng thông tin của bên nhận tiền.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Xác minh kết nối",
+          "html": "<p>Hoàn tất xác minh trên Stripe rồi quay lại kiểm tra trạng thái kết nối. Hoàn thành các bước còn thiếu trước khi bật thanh toán trực tuyến.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Xem trạng thái thanh toán",
+          "html": "<p>Kiểm tra phương thức thanh toán của chỗ nghỉ và lưu. Xem trạng thái thanh toán trong đặt phòng trước khi yêu cầu khách trả tiền lần nữa.</p>"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "jak-zkontrolovat-predplatne",
+    "indexAfter": "jak-upravit-profil-v-nastaveni",
+    "relatedSlugs": [
+      "jak-upravit-profil-v-nastaveni",
+      "prvni-prihlaseni-a-orientace-v-uctu"
+    ],
+    "en": {
+      "title": "How to check your subscription",
+      "lead": "Select the organization that owns the properties.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Find your plan",
+          "html": "<p>Open Settings and choose Subscription to check the current plan and renewal date.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Check the limit",
+          "html": "<p>Compare the property limit with the active properties. If a property is locked, check the workspace and limit before creating a replacement.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Review changes",
+          "html": "<p>Only the owner manages the subscription. Review the amount and renewal terms before confirming a change, then check the plan status.</p>"
+        }
+      ]
+    },
+    "cs": {
+      "title": "Jak zkontrolovat předplatné",
+      "lead": "Vyberte organizaci, které patří nemovitosti.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Najděte tarif",
+          "html": "<p>V Nastavení otevřete Předplatné a ověřte tarif a datum obnovení.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Ověřte limit",
+          "html": "<p>Porovnejte limit s aktivními nemovitostmi. Pokud je nemovitost zamčená, ověřte organizaci a limit, než vytvoříte náhradu.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Zkontrolujte změny",
+          "html": "<p>Předplatné spravuje pouze vlastník. Před potvrzením změny ověřte částku a podmínky obnovení, poté zkontrolujte stav tarifu.</p>"
+        }
+      ]
+    },
+    "vi": {
+      "title": "Cách kiểm tra gói đăng ký",
+      "lead": "Chọn tổ chức sở hữu chỗ nghỉ.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Xem gói",
+          "html": "<p>Trong Cài đặt, mở Gói đăng ký để xem gói hiện tại và ngày gia hạn.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Kiểm tra giới hạn",
+          "html": "<p>So sánh giới hạn với số chỗ nghỉ đang hoạt động. Nếu một chỗ bị khóa, kiểm tra tổ chức và giới hạn trước khi tạo chỗ thay thế.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Xem lại thay đổi",
+          "html": "<p>Chỉ chủ sở hữu quản lý gói đăng ký. Xem số tiền và điều kiện gia hạn trước khi xác nhận thay đổi rồi kiểm tra trạng thái gói.</p>"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "jak-spravovat-tym-organizace",
+    "indexAfter": "jak-upravit-profil-v-nastaveni",
+    "relatedSlugs": [
+      "jak-upravit-profil-v-nastaveni",
+      "prvni-prihlaseni-a-orientace-v-uctu"
+    ],
+    "en": {
+      "title": "How to manage workspace access",
+      "lead": "Check the organization in the menu before inviting anyone.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Check membership",
+          "html": "<p>Open Organization in Settings and review the current members and pending invitations.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Invite a colleague",
+          "html": "<p>If you manage the team, enter the intended member’s email and check it before sending. Members can manage properties and guest records across this workspace.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Verify access",
+          "html": "<p>Check the invitation status before resending. If a colleague sees the wrong properties, ask them to switch organizations. The owner manages billing.</p>"
+        }
+      ]
+    },
+    "cs": {
+      "title": "Jak spravovat přístup k organizaci",
+      "lead": "Před pozváním zkontrolujte organizaci v nabídce.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Zkontrolujte členy",
+          "html": "<p>V Nastavení otevřete Organizaci a projděte členy a čekající pozvánky.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Pozvěte kolegu",
+          "html": "<p>Pokud spravujete tým, zadejte e-mail člena a před odesláním ho ověřte. Členové mohou spravovat nemovitosti i údaje hostů v celé organizaci.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Ověřte přístup",
+          "html": "<p>Před opětovným odesláním ověřte stav pozvánky. Pokud kolega vidí jiné nemovitosti, požádejte ho o přepnutí organizace. Platby za předplatné spravuje vlastník.</p>"
+        }
+      ]
+    },
+    "vi": {
+      "title": "Cách quản lý quyền truy cập tổ chức",
+      "lead": "Kiểm tra tổ chức trong menu trước khi mời người khác.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Xem thành viên",
+          "html": "<p>Mở Tổ chức trong Cài đặt và xem thành viên cùng lời mời đang chờ.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Mời đồng nghiệp",
+          "html": "<p>Nếu có quyền quản lý nhóm, nhập và kiểm tra email trước khi gửi. Thành viên có thể quản lý chỗ nghỉ và hồ sơ khách trong toàn tổ chức.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Kiểm tra quyền truy cập",
+          "html": "<p>Xem trạng thái lời mời trước khi gửi lại. Nếu đồng nghiệp thấy sai chỗ nghỉ, hãy yêu cầu họ chuyển tổ chức. Chủ sở hữu quản lý gói đăng ký.</p>"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "jak-cist-prehled-trzeb",
+    "indexAfter": "jak-vystavit-fakturu-z-rezervace",
+    "relatedSlugs": [
+      "jak-vystavit-fakturu-z-rezervace",
+      "prvni-prihlaseni-a-orientace-v-uctu"
+    ],
+    "en": {
+      "title": "How to compare property revenue",
+      "lead": "Select the reporting period and properties.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Set the period",
+          "html": "<p>Compare the same dates for each property and check the currency shown above the results.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Investigate changes",
+          "html": "<p>Use the monthly view to find a change, then compare individual properties. Check the original bookings for missing prices or a different currency.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Reconcile totals",
+          "html": "<p>Treat converted totals as estimates. Reconcile amounts against the original reservations and payment records before using them for accounting.</p>"
+        }
+      ]
+    },
+    "cs": {
+      "title": "Jak porovnat tržby nemovitostí",
+      "lead": "Vyberte období a nemovitosti.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Nastavte období",
+          "html": "<p>Porovnávejte stejné termíny a ověřte měnu přehledu.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Prověřte změny",
+          "html": "<p>V měsíčním přehledu najděte změnu a porovnejte jednotlivé nemovitosti. V rezervacích ověřte chybějící ceny a jiné měny.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Ověřte součty",
+          "html": "<p>Přepočtené součty jsou orientační. Před použitím v účetnictví ověřte částky v původních rezervacích a platbách.</p>"
+        }
+      ]
+    },
+    "vi": {
+      "title": "Cách so sánh doanh thu chỗ nghỉ",
+      "lead": "Chọn kỳ báo cáo và chỗ nghỉ.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Chọn kỳ",
+          "html": "<p>So sánh cùng khoảng thời gian và kiểm tra loại tiền hiển thị.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Tìm biến động",
+          "html": "<p>Tìm biến động trong báo cáo tháng rồi so sánh từng chỗ nghỉ. Kiểm tra đặt phòng gốc xem có thiếu giá hoặc dùng tiền tệ khác không.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Đối chiếu tổng",
+          "html": "<p>Tổng sau quy đổi chỉ để tham khảo. Đối chiếu với đặt phòng và thanh toán gốc trước khi sử dụng cho kế toán.</p>"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "jak-priradit-pravni-subjekt",
+    "indexAfter": "jak-vystavit-fakturu-z-rezervace",
+    "relatedSlugs": [
+      "jak-vystavit-fakturu-z-rezervace",
+      "prvni-prihlaseni-a-orientace-v-uctu"
+    ],
+    "en": {
+      "title": "How to assign a legal entity",
+      "lead": "Open Legal entities and find the business or person responsible for the property.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Find the entity",
+          "html": "<p>Check existing entries before creating another one.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Check assignments",
+          "html": "<p>Verify the name, address and registration details. Save the entity and check which properties use it, especially before changing the default.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Review documents",
+          "html": "<p>Check the invoice issuer and the entity used for municipal reporting separately. Review the selected details before issuing a document.</p>"
+        }
+      ]
+    },
+    "cs": {
+      "title": "Jak přiřadit právní subjekt",
+      "lead": "V právních subjektech najděte firmu či osobu odpovědnou za nemovitost.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Najděte subjekt",
+          "html": "<p>Než přidáte nový záznam, zkontrolujte stávající.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Ověřte přiřazení",
+          "html": "<p>Ověřte název, adresu a identifikační údaje. Subjekt uložte a ověřte přiřazené nemovitosti, zejména před změnou výchozího subjektu.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Zkontrolujte doklady",
+          "html": "<p>Zvlášť zkontrolujte vystavitele faktur a subjekt pro hlášení obci. Před vystavením dokladu ověřte vybrané údaje.</p>"
+        }
+      ]
+    },
+    "vi": {
+      "title": "Cách gán chủ thể kinh doanh",
+      "lead": "Trong mục Chủ thể pháp lý, tìm doanh nghiệp hoặc cá nhân phụ trách chỗ nghỉ.",
+      "sections": [
+        {
+          "id": "step-1",
+          "title": "1. Tìm chủ thể",
+          "html": "<p>Kiểm tra danh sách trước khi tạo mới.</p>"
+        },
+        {
+          "id": "step-2",
+          "title": "2. Kiểm tra liên kết",
+          "html": "<p>Kiểm tra tên, địa chỉ và thông tin đăng ký. Lưu và xem các chỗ nghỉ đã gán, nhất là trước khi đổi chủ thể mặc định.</p>"
+        },
+        {
+          "id": "step-3",
+          "title": "3. Kiểm tra chứng từ",
+          "html": "<p>Kiểm tra riêng bên xuất hóa đơn và bên báo cáo cho chính quyền địa phương. Xác nhận thông tin trước khi phát hành chứng từ.</p>"
+        }
+      ]
+    }
+  }
+]

@@ -57,8 +57,10 @@ class Page(HTMLParser):
 
 def main():
     errors = []
-    expected_slugs = {item['slug'] for item in REVIEW['articles']}
-    if len(expected_slugs) != len(REVIEW['articles']):
+    dashboard = json.loads((ROOT / 'knowledge base/dashboard-guides.json').read_text())
+    inventory = REVIEW['articles'] + dashboard
+    expected_slugs = {item['slug'] for item in inventory}
+    if len(expected_slugs) != len(inventory):
         errors.append('Duplicate review ledger entries')
     pages = {file.relative_to(HTML).as_posix(): Page(file.read_text()) for file in HTML.rglob('*.html')}
     sitemap = ET.parse(ROOT / 'sitemap.xml')
@@ -129,7 +131,7 @@ def main():
                     target_page = pages.get(site_path[len('/knowledge-base/html/'):] if site_path.startswith('/knowledge-base/html/') else site_path)
                     if target_page and fragment not in target_page.ids:
                         errors.append(f'{file}: missing fragment {link}')
-    for source in ['workflow-guides.json', 'reviewed-guides.json']:
+    for source in ['workflow-guides.json', 'reviewed-guides.json', 'dashboard-guides.json']:
         for guide in json.loads((ROOT / 'knowledge base' / source).read_text()):
             # Anchor names are localized; compare section and workflow coverage.
             shapes = [(len(guide[locale]['sections']), len(guide[locale].get('steps', []))) for locale in LOCALES]
